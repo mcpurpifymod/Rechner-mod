@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "rechner",
+  "version": "1.0.0",
+  "name": "Inventar-Rechner",
+  "description": "Taschenrechner im Inventar in Blau und Rot.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.rechner.RechnerClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

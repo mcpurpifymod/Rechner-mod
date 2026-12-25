@@ -1,0 +1,20 @@
+JAR BAUEN (ueber GitHub, nichts installieren)
+1. Auf github.com ein neues Repository anlegen.
+2. ZIP entpacken und den INHALT hochladen ("uploading an existing file").
+   Der Ordner .github muss mit dabei sein. Er ist versteckt; falls er fehlt:
+   "Add file > Create new file", Name .github/workflows/build.yml, Inhalt einfuegen.
+3. Reiter "Actions" oeffnen, "Jar bauen" abwarten (bei Bedarf "Run workflow").
+4. Unten unter "Artifacts" rechner-mod-jar herunterladen und entpacken.
+   Die richtige Datei ist die OHNE "-sources" im Namen.
+
+Alternative am PC: JDK 21 + Gradle 9.2.1 installieren, im Ordner "gradle build".
+Die Jar liegt dann in build/libs.
+
+INSTALLIEREN
+Fabric Loader fuer 1.21.11 installieren, dann Fabric API und die Rechner-Jar
+in den mods-Ordner legen.
+
+BEDIENEN
+Inventar oeffnen (E). Mausklick oder Nummernblock, Enter = Ergebnis,
+Ruecktaste = eine Ziffer loeschen, Entf = alles loeschen.
+Der Knopf oben rechts blendet den Rechner aus und ein.
